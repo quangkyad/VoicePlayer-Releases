@@ -53,9 +53,10 @@ VoicePlayer cho phép phát các đoạn âm thanh có sẵn vào luồng microp
 
 1. Tải APK từ Releases và cài đặt.
 2. Mở VoicePlayer, cấp quyền root và quyền cửa sổ nổi khi được yêu cầu.
-3. Thêm các tệp âm thanh vào thư viện 
+3. Chuẩn bị file giọng nói mà bạn muốn thêm ( mp3 ,waw)
 4. Chọn ứng dụng đích.
-5. Bật cửa sổ nổi, mở ứng dụng đích và sử dụng nút phát âm thanh.
+5. Bật cửa sổ nổi.
+6. Mở game bật mic và trải nghiệm 
 
 ## 📋 Nhật ký phiên bản
 
