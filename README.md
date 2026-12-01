@@ -4,7 +4,7 @@
 
 ### Biến âm thanh của bạn thành tiếng nói trong trò chơi
 
-**Ứng dụng Android dành cho thiết bị đã root · Phát triển tại Việt Nam 🇻🇳**
+**Ứng dụng Android dành cho thiết bị đã root **
 
 [![Android](https://img.shields.io/badge/Android-Rooted-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/quangkyad/VoicePlayer-Releases/releases)
 [![Version](https://img.shields.io/badge/Version-1.5-2563EB?style=for-the-badge)](https://github.com/quangkyad/VoicePlayer-Releases/releases/tag/v1.5)
@@ -20,7 +20,7 @@
 
 ## ✨ VoicePlayer là gì?
 
-VoicePlayer cho phép phát các đoạn âm thanh có sẵn vào luồng microphone của ứng dụng được chọn trên Android đã root. Điều khiển âm thanh ngay trong trò chơi bằng cửa sổ nổi, không cần chuyển qua lại giữa các ứng dụng.
+VoicePlayer cho phép phát các đoạn âm thanh có sẵn vào luồng microphone của ứng dụng được chọn trên Android đã root.Khác với các ứng dụng khác khi sử dụng sẽ phát qua loa và mic sẽ thu lại, ứng dụng này sẽ truyền trực tiếp vào mic game cho hiệu ứng giống giọng nói thật.Điều khiển âm thanh ngay trong trò chơi bằng cửa sổ nổi, không cần chuyển qua lại giữa các ứng dụng.
 
 ## 🚀 Tính năng
 
@@ -34,6 +34,8 @@ VoicePlayer cho phép phát các đoạn âm thanh có sẵn vào luồng microp
 | 🇻🇳 Khác biệt| Âm thanh được chọn sẽ truyền thẳng vào MIC không thông qua loa.
 | 🌙 Giao diện | Phong cách gaming tối, tiếng Việt |
 ## 📥 Tải xuống
+
+**Thay đổi giọng nói thời gian thực đang trong quá trình thử nghiệm**
 
 **VoicePlayer v1.5 — Bản thử nghiệm**
 
