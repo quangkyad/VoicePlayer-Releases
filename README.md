@@ -20,7 +20,7 @@
 
 ## ✨ VoicePlayer là gì?
 
-VoicePlayer cho phép phát các đoạn âm thanh có sẵn vào luồng microphone của ứng dụng được chọn trên Android đã root. Khác với các ứng dụng khác khi sử dụng sẽ phát qua loa và mic sẽ thu lại, ứng dụng này sẽ truyền trực tiếp vào mic game cho hiệu ứng giống giọng nói thật.Điều khiển âm thanh ngay trong trò chơi bằng cửa sổ nổi, không cần chuyển qua lại giữa các ứng dụng.
+VoicePlayer cho phép phát các đoạn âm thanh có sẵn vào luồng microphone của ứng dụng được chọn trên Android đã root. Khác với các ứng dụng khác khi sử dụng sẽ phát qua loa và mic sẽ thu lại, ứng dụng này sẽ truyền trực tiếp vào mic game cho hiệu ứng giống giọng nói thật. Điều khiển âm thanh ngay trong trò chơi bằng cửa sổ nổi, không cần chuyển qua lại giữa các ứng dụng.
 
 ## 🚀 Tính năng
 
